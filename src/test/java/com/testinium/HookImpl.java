@@ -146,6 +146,7 @@ public class HookImpl {
                 capabilities.setCapability("useNewWDA", false);
                 capabilities.setCapability("autoAcceptAlerts",true);
                 capabilities.setCapability("testinium:takesScreenshot", true);
+                capabilities.setCapability("testinium:recordsVideo", true);
                 //capabilities.setCapability(MobileCapabilityType.NEW_COMMAND_TIMEOUT, 5);
                 appiumDriver = new IOSDriver(new URL(hubURL), capabilities);
             }
