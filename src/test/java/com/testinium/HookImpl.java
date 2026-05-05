@@ -37,7 +37,7 @@ public class HookImpl {
     protected boolean localAndroid=true;
     public static boolean isDeviceAnd=true;
     protected static Selector selector ;
-    String key = "mehmetaksahin:1882cf542fc47337cc15bd24e3088fec";
+    String key = "furkankartal:9b82da9f973edeb76a08bdc7b5620c31";
 
 
     @BeforeScenario
@@ -71,7 +71,7 @@ public class HookImpl {
                 desiredCapabilities.setCapability(MobileCapabilityType.NEW_COMMAND_TIMEOUT, 3000);
                 desiredCapabilities.setCapability("unicodeKeyboard", false);
                 //desiredCapabilities.setCapability("resetKeyboard", true);
-                URL url = new URL("http://127.0.0.1:4723/wd/hub");
+                URL url = new URL("http://hub.testinium.io/wd/hub");
                 appiumDriver = new AndroidDriver(url, desiredCapabilities);
                 appiumDriver.hideKeyboard();
             } else {
@@ -88,16 +88,16 @@ public class HookImpl {
                 desiredCapabilities.setCapability(MobileCapabilityType.PLATFORM_VERSION, "13.3.1");
                 desiredCapabilities.setCapability(MobileCapabilityType.NEW_COMMAND_TIMEOUT, 300);
 
-                URL url = new URL("http://127.0.0.1:4723/wd/hub");
+                URL url = new URL("http://hub.testinium.io/wd/hub");
                 appiumDriver = new IOSDriver(url, desiredCapabilities);
 
 
             }
         } else {
             //String hubURL = "http://host.docker.internal:4444/wd/hub";
-            String hubURL = "http://hub-devcluster.testinium.io:4444/wd/hub";
+            String hubURL = "http://hub.testinium.io/wd/hub";
             DesiredCapabilities capabilities = new DesiredCapabilities();
-            capabilities.setCapability("key", "mehmetaksahin:1882cf542fc47337cc15bd24e3088fec");
+            capabilities.setCapability("key", "furkankartal:9b82da9f973edeb76a08bdc7b5620c31");
             System.out.println("key:" + key);
             System.out.println("platform" + System.getenv("platform"));
             System.out.println("version" + System.getenv("version"));
